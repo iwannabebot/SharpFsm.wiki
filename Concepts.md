@@ -87,6 +87,3 @@ fsm.TryTransitionTo(TicketState.InProgress, context); // Does not move to InProg
 context.IsAgentAssigned = true;
 fsm.TryTransitionTo(TicketState.InProgress, context); // Moves to InProgress
 ```
-
-
-
