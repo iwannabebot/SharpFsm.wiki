@@ -10,33 +10,6 @@ A flexible finite state machine (FSM) library for .NET written in C#, it is desi
 - **Extensible**: Easily extend the library to fit specific needs or integrate with other systems.
 - **Cross-Platform**: Multi-targeted for broad .NET compatibility
 
-# Concepts
-
-## State
-A state represents a distinct condition or situation in the lifecycle of an object or process. In SharpFsm, states are typically defined using an enum (e.g., Open, Closed, InProgress).
-
-## Transition
-A transition is a rule that defines how the FSM moves from one state to another.
-Each transition specifies:
-- The source state (where the transition starts)
-- The target state (where the transition ends)
-- An optional condition (a function that must return true for the transition to occur)
-- An optional side effect (an action to execute when the transition happens)
-
-## Condition
-A condition is a predicate (function) that determines if a transition is allowed, based on the current context.
-Example: `ctx => ctx.IsAgentAssigned`
-
-## Side Effect
-A side effect is an action that is executed when a transition occurs.
-Example: `ctx => Console.WriteLine("Customer notified")`
-
-## Context
-The context is an object that holds data relevant to the FSM’s operation and is passed to conditions and side effects.
-Example: a `TicketContext` with properties like `IsAgentAssigned`.
-
-## State Machine Definition
-A state machine definition describes all possible states, transitions, the initial state, and associated logic for an FSM.
 
 # Advantage of using FSM
 
