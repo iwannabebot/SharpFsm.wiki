@@ -1,8 +1,8 @@
-# SharpFsm
+# What is SharpFsm?
 
 A flexible finite state machine (FSM) library for .NET written in C#, it is designed to create and manage Finite State Machines (FSMs) in a simple and efficient way. It allows developers to define states, transitions, and events, enabling the modeling of complex behaviors in a structured manner.
 
-## Quick Start
+# Quick Start
 
 Install SharpFsm via NuGet Package Manager or dotnet.
 
@@ -30,7 +30,7 @@ fsm.TryTransitionTo(SwitchState.On, context);
 Console.WriteLine(fsm.Current); // On
 ```
 
-## Features
+# Features
 - **State Management**: Easily define and manage states in your FSM. Strongly-typed FSMs using enums for states
 - **Transition Handling**: Transition conditions and side effects.
 - **Serialization**: Serialization to/from JSON and YAML.
@@ -38,12 +38,12 @@ Console.WriteLine(fsm.Current); // On
 - **Extensible**: Easily extend the library to fit specific needs or integrate with other systems.
 - **Cross-Platform**: Multi-targeted for broad .NET compatibility
 
-## Concepts
+# Concepts
 
-### State
+## State
 A state represents a distinct condition or situation in the lifecycle of an object or process. In SharpFsm, states are typically defined using an enum (e.g., Open, Closed, InProgress).
 
-### Transition
+## Transition
 A transition is a rule that defines how the FSM moves from one state to another.
 Each transition specifies:
 - The source state (where the transition starts)
@@ -51,22 +51,22 @@ Each transition specifies:
 - An optional condition (a function that must return true for the transition to occur)
 - An optional side effect (an action to execute when the transition happens)
 
-### Condition
+## Condition
 A condition is a predicate (function) that determines if a transition is allowed, based on the current context.
 Example: `ctx => ctx.IsAgentAssigned`
 
-### Side Effect
+## Side Effect
 A side effect is an action that is executed when a transition occurs.
 Example: `ctx => Console.WriteLine("Customer notified")`
 
-### Context
+## Context
 The context is an object that holds data relevant to the FSM’s operation and is passed to conditions and side effects.
 Example: a `TicketContext` with properties like `IsAgentAssigned`.
 
-### State Machine Definition
+## State Machine Definition
 A state machine definition describes all possible states, transitions, the initial state, and associated logic for an FSM.
 
-## Advantage of using FSM
+# Advantage of using FSM
 
 Using a finite state machine (FSM) for managing state offers several advantages over ad-hoc approaches (like scattered conditionals, flags, or event-driven code) and even over some object-oriented state patterns. Here are the key benefits:
 
@@ -103,7 +103,7 @@ Using a finite state machine (FSM) for managing state offers several advantages 
 | Event-driven     | Makes allowed transitions explicit and predictable   |
 | State pattern    | FSM is more declarative and easier to visualize      |
 
-## Use Cases
+# Use Cases
 Here are some common use cases for implementing a finite state machine (FSM) in software development:
 
 1. Workflow and Process Management
@@ -132,7 +132,7 @@ Here are some common use cases for implementing a finite state machine (FSM) in 
     - Why: Parsing often involves moving through states based on input characters or tokens.
 
 
-## Example
+# Example
 
 Let's define a state machine for order management.
 
