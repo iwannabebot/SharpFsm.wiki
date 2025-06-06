@@ -78,7 +78,7 @@ var context = new TicketContext { IsAgentAssigned = false, CustomerEmail = "test
 var definition = FiniteStateMachineBuilder<TicketState, TicketContext>.Create("Ticket")
     .WithInitialState(TicketState.New)
     .AddTransition(TicketState.New, TicketState.InProgress)
-        .WithGuard(ctx => ctx.IsAgentAssigned)
+        .When(ctx => ctx.IsAgentAssigned)
         .WithSideEffect((ctx) => Notify(ctx.CustomerEmail))
         .Done()
     .Build();
